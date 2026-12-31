@@ -1,0 +1,26 @@
+
+> campus-booking@0.1.0 test
+> npm run test:unit && npm run test:e2e
+
+
+> campus-booking@0.1.0 test:unit
+> jest
+
+PASS tests/resource-card.test.tsx (5.39 s)
+PASS tests/booking-form.test.tsx (6.208 s)
+
+Test Suites: 2 passed, 2 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        14.208 s, estimated 20 s
+Ran all test suites.
+
+> campus-booking@0.1.0 test:e2e
+> playwright test
+
+
+Running 1 test using 1 worker
+
+  ok 1 e2e\booking.spec.ts:3:1 › student1 logs in, creates a booking and sees it in the list (2.6s)
+
+  1 passed (1.6m)
