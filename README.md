@@ -12,6 +12,10 @@ CSC337 lab final, variant 0 (lab equipment and loans). Next.js frontend in `src/
 
 ## Deploy
 
-1. API: on a Node host such as Render, set the root directory to `booking-api`, the start command to `npm start`, and
-   `API_TOKEN_SECRET` to a long random string. Data is in memory and resets on restart.
-2. Frontend: import the repository in Vercel and set `API_BASE_URL` (the API's public URL) and `NEXTAUTH_SECRET`.
+Both parts are Vercel projects imported from this repository.
+
+1. API: set the root directory to `booking-api` and `API_TOKEN_SECRET` to a long random string.
+2. Frontend: keep the default root directory and set `API_BASE_URL` (the API project's public URL) and `NEXTAUTH_SECRET`.
+
+The API keeps its data in memory. On Vercel, bookings can disappear when a function instance restarts or a second one
+starts. A Node host that runs one long-lived process (`npm start` in `booking-api`) avoids this between restarts.
